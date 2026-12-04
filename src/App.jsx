@@ -129,8 +129,9 @@ const FEATURED_PROJECTS = [
     subtitle: "Interactive Scripture Quiz & Challenge Platform",
     description: "An engaging, responsive web challenge platform crafted for fast scripture trivia, interactive rounds, score progression, and seamless play across mobile and desktop devices.",
     tags: ["React.js", "JavaScript", "Interactive UI", "Responsive Design"],
-    link: "https://github.com/Anibe007",
-    linkLabel: "View on GitHub",
+    link: "https://slap-bible-pattern-challenge-33s9.vercel.app/",
+    displayHost: "slap-bible-pattern-challenge-33s9.vercel.app",
+    linkLabel: "View Project",
     type: "quiz",
     icon: BookOpen
   },
@@ -141,8 +142,9 @@ const FEATURED_PROJECTS = [
     subtitle: "Next-Generation Web Experience & Interface",
     description: "A second-generation frontend architecture engineered with clean modular components, fluid layout transitions, intuitive navigation, and a refined modern glass-inspired interface.",
     tags: ["React.js", "UI Architecture", "CSS3", "Performance"],
-    link: "https://github.com/Anibe007",
-    linkLabel: "View on GitHub",
+    link: "https://gamd-ii.vercel.app/",
+    displayHost: "gamd-ii.vercel.app",
+    linkLabel: "View Project",
     type: "platform",
     icon: Layers
   }
@@ -677,7 +679,7 @@ function App() {
                         <div className="mockup-circle"></div>
                         <div className="mockup-circle"></div>
                         <div className="mockup-circle"></div>
-                        <span className="mockup-url">{project.title.toLowerCase().replace(/\s+/g, "-")}.app</span>
+                        <span className="mockup-url">{project.displayHost}</span>
                       </div>
                       <div className="mockup-inner featured-mockup-inner">
                         <div className="featured-icon-orb">
@@ -703,12 +705,6 @@ function App() {
                         className="project-link"
                       >
                         {project.linkLabel} <ExternalLink size={15} />
-                      </a>
-                      <a
-                        href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Inquiry about ${project.title}`)}`}
-                        className="project-link-secondary"
-                      >
-                        Request Demo <ArrowRight size={14} />
                       </a>
                     </div>
                   </div>
@@ -752,7 +748,7 @@ function App() {
                     rel="noopener noreferrer" 
                     className="project-link"
                   >
-                    Launch Live Site <ExternalLink size={15} />
+                    View Project <ExternalLink size={15} />
                   </a>
                 </div>
               </div>
